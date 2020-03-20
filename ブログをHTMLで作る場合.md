@@ -12,6 +12,7 @@
     <div>
       <main>
         <div class="blog">
+          <!-- この中にブログの要素をコーディングすること -->
           <h2>blog</h2>
         </div>
       </main>
